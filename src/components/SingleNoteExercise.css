@@ -1,0 +1,206 @@
+.single-note-exercise {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.exercise-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.exercise-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.exit-btn {
+  padding: 8px 16px;
+  background: #9e9e9e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.exit-btn:hover {
+  background: #757575;
+}
+
+/* Setup */
+.exercise-setup {
+  text-align: center;
+}
+
+.start-btn {
+  padding: 16px 48px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.2s;
+}
+
+.start-btn:hover {
+  background: #1976D2;
+}
+
+/* Playing */
+.exercise-playing {
+  text-align: center;
+}
+
+/* Progress bar */
+.progress-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4CAF50;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Staff container */
+.staff-container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.note-name-hint {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background: #2196F3;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Feedback panel */
+.feedback-panel {
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.feedback-panel.correct {
+  background: #e8f5e9;
+}
+
+.feedback-panel.wrong {
+  background: #ffebee;
+}
+
+.feedback-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.feedback-icon {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.feedback-panel.correct .feedback-icon {
+  color: #4CAF50;
+}
+
+.feedback-panel.wrong .feedback-icon {
+  color: #f44336;
+}
+
+.feedback-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.feedback-panel.correct .feedback-text {
+  color: #2E7D32;
+}
+
+.feedback-panel.wrong .feedback-text {
+  color: #c62828;
+}
+
+.feedback-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.feedback-hint {
+  font-size: 14px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.feedback-hint strong {
+  color: #333;
+}
+
+/* Instruction */
+.instruction {
+  color: #666;
+  font-style: italic;
+  margin: 20px 0;
+}
+
+/* Current stats */
+.current-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.current-stats .stat {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.current-stats .stat.correct {
+  color: #4CAF50;
+}
+
+.current-stats .stat.wrong {
+  color: #f44336;
+}
+
+/* Complete */
+.exercise-complete {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.exercise-complete h3 {
+  color: #333;
+  margin-bottom: 20px;
+}

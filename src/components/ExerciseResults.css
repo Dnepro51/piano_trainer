@@ -1,0 +1,128 @@
+.exercise-results {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.exercise-results h2 {
+  text-align: center;
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.grade {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 30px;
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.responses-list {
+  margin-bottom: 20px;
+}
+
+.responses-list h3 {
+  font-size: 14px;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.response-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.response-item.correct {
+  background: #e8f5e9;
+}
+
+.response-item.wrong {
+  background: #ffebee;
+}
+
+.response-number {
+  font-weight: bold;
+  color: #666;
+  width: 30px;
+}
+
+.response-expected,
+.response-played {
+  flex: 1;
+}
+
+.response-time {
+  color: #666;
+  font-size: 12px;
+}
+
+.response-status {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+}
+
+.response-item.correct .response-status {
+  color: #4CAF50;
+}
+
+.response-item.wrong .response-status {
+  color: #f44336;
+}
+
+.close-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: #1976D2;
+}

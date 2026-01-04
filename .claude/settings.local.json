@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npx:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 5 npm run dev:*)",
+      "Bash(git remote add:*)",
+      "Bash(cat:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Piano Trainer with MIDI player\n\nFeatures:\n- MIDI keyboard input support (WebMIDI.js)\n- Sheet music display (VexFlow)\n- Sound synthesis (Tone.js)\n- Single note exercise mode\n- MIDI file player with:\n  - Practice mode (wait for correct note)\n  - Performance mode (play along)\n  - Count-in before playback\n  - Metronome with visual beat indicator\n  - BPM control\n  - Note hints\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n)\")"
+    ]
+  }
+}

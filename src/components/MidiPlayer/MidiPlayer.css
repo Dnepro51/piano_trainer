@@ -1,0 +1,458 @@
+.midi-player {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.midi-player-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.midi-player-header h2 {
+  flex: 1;
+  margin: 0;
+}
+
+.back-btn {
+  padding: 8px 16px;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  background: #e0e0e0;
+}
+
+.settings-btn {
+  padding: 8px 12px;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.settings-btn:hover {
+  background: #e0e0e0;
+}
+
+/* File Loader */
+.midi-file-loader {
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  padding: 60px 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.midi-file-loader:hover,
+.midi-file-loader.dragging {
+  border-color: #2196F3;
+  background: #f5f9ff;
+}
+
+.midi-file-loader.loading {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.loader-content .icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.loader-content p {
+  margin: 8px 0;
+  color: #333;
+}
+
+.loader-content .hint {
+  color: #888;
+  font-size: 14px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f0f0f0;
+  border-top-color: #2196F3;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 16px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error-message {
+  margin-top: 16px;
+  padding: 12px;
+  background: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+}
+
+/* File Info */
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.file-name {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.file-meta {
+  color: #666;
+  font-size: 14px;
+}
+
+.new-file-btn {
+  margin-left: auto;
+  padding: 6px 12px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.new-file-btn:hover {
+  background: #f0f0f0;
+}
+
+/* Sheet Music */
+.midi-sheet-music {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.sheet-container {
+  overflow-x: auto;
+}
+
+.note-hints {
+  margin-top: 16px;
+  padding: 12px;
+  background: #e3f2fd;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.hint-note {
+  font-weight: 600;
+  color: #1976D2;
+}
+
+/* Count-in Overlay */
+.count-in-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.count-in-number {
+  font-size: 150px;
+  font-weight: bold;
+  color: white;
+  animation: count-pulse 0.5s ease-out;
+}
+
+.count-in-text {
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 20px;
+}
+
+@keyframes count-pulse {
+  0% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Metronome Visual */
+.metronome-visual {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.beat-indicator {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f0f0f0;
+  font-weight: 600;
+  font-size: 18px;
+  transition: all 0.1s;
+}
+
+.beat-indicator.active {
+  background: #2196F3;
+  color: white;
+  transform: scale(1.2);
+}
+
+/* Player Controls */
+.midi-player-controls {
+  background: #f8f8f8;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.transport-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.control-btn {
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.control-btn.play {
+  background: #4CAF50;
+  color: white;
+}
+
+.control-btn.play:hover {
+  background: #43A047;
+}
+
+.control-btn.pause {
+  background: #FF9800;
+  color: white;
+}
+
+.control-btn.pause:hover {
+  background: #FB8C00;
+}
+
+.control-btn.stop {
+  background: #f44336;
+  color: white;
+}
+
+.control-btn.stop:hover {
+  background: #E53935;
+}
+
+/* Progress */
+.progress-container {
+  margin-bottom: 20px;
+}
+
+.time-display {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  position: relative;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2196F3;
+  border-radius: 4px;
+  transition: width 0.1s;
+}
+
+.progress-handle {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  background: #2196F3;
+  border: 2px solid white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.position-display {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin-top: 8px;
+}
+
+/* BPM Control */
+.bpm-control {
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.bpm-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.bpm-input-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.bpm-slider {
+  flex: 1;
+}
+
+.bpm-number {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.bpm-unit {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Status */
+.status-indicator {
+  text-align: center;
+  padding: 12px;
+  margin-top: 16px;
+  border-radius: 4px;
+}
+
+.status-indicator.waiting {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+/* Settings Panel */
+.settings-panel {
+  margin-top: 20px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.midi-player-settings h3 {
+  margin: 0 0 16px 0;
+}
+
+.setting-group {
+  margin-bottom: 16px;
+}
+
+.setting-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.setting-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.setting-hint {
+  color: #888;
+  font-size: 13px;
+  margin-left: auto;
+}
+
+.setting-select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.volume-slider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding-left: 26px;
+}
+
+.volume-slider input[type="range"] {
+  flex: 1;
+}
+
+/* Completion */
+.completion-message {
+  text-align: center;
+  padding: 24px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.completion-message button {
+  margin-top: 12px;
+  padding: 8px 24px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.completion-message button:hover {
+  background: #43A047;
+}

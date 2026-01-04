@@ -1,0 +1,1 @@
+export { MidiPlayer } from './MidiPlayer';
